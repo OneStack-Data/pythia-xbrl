@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pythia-xbrl"
+version = "0.1.0"
+description = "Drop-in SEC EDGAR XBRL financial statement engine for Python apps (yfinance/vendor alternative), with point-in-time tie-outs and an embeddable Pythia viewer."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [
+  { name = "OneStack Data / Pythia Analytics" },
+]
+keywords = ["sec", "edgar", "xbrl", "financial-statements", "10-k", "10-q", "quant", "finance"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+excel = [
+  "xlsxwriter>=3.2",
+]
+pandas = [
+  "pandas>=2.0",
+]
+all = [
+  "pandas>=2.0",
+  "xlsxwriter>=3.2",
+]
+dev = [
+  "pandas>=2.0",
+  "pytest>=8.0",
+  "ruff>=0.6",
+  "xlsxwriter>=3.2",
+]
+
+[project.scripts]
+pythia-xbrl = "pythia_xbrl.cli:main"
+
+[project.urls]
+Homepage = "https://pythia-analytics.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pythia_xbrl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501", "UP042"]
