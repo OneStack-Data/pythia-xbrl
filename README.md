@@ -1,13 +1,14 @@
 <div align="center">
-  <img src="docs/assets/pythia-logo.png" alt="Pythia Analytics" width="76" />
+  <img src="https://raw.githubusercontent.com/OneStack-Data/pythia-xbrl/main/docs/assets/pythia-logo.png" alt="Pythia Analytics" width="76" />
 </div>
 
 # pythia-xbrl
 
 **Drop-in SEC EDGAR XBRL financial statements for Python apps & AI agents — built as a deterministic replacement for `yfinance` and paid vendor financial APIs, with Pythia Analytics institutional controls.**
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](pyproject.toml)
+[![PyPI version](https://img.shields.io/pypi/v/pythia-xbrl.svg)](https://pypi.org/project/pythia-xbrl/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://github.com/OneStack-Data/pythia-xbrl/blob/main/LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://github.com/OneStack-Data/pythia-xbrl/blob/main/pyproject.toml)
 
 *Built to power [Pythia Analytics](https://pythia-analytics.com) — institutional equity research with zero paid financial-statement vendor fallbacks.*
 
@@ -54,7 +55,7 @@ Across **513 S&P 500 companies** over **8 annual periods** with **zero third-par
 | **As-Filed 10-K/10-Q Linkbase Match** | 466 / 513 (90.8%) | **512 / 513 (99.81%)** | Embedded `*.xsd` + `10-K/A` skip |
 | **As-Filed `*_cal.xml` Tie-Out Pass** | 97.72% (`25,116` passed) | **97.71%** (`27,317` passed) | Full S&P 500 coverage |
 
-Read the full research write-up & post-mortem on all 10 real-world SEC XBRL traps in **[docs/sp500_xbrl_benchmark.md](docs/sp500_xbrl_benchmark.md)**.
+Read the full research write-up & post-mortem on all 10 real-world SEC XBRL traps in **[docs/sp500_xbrl_benchmark.md](https://github.com/OneStack-Data/pythia-xbrl/blob/main/docs/sp500_xbrl_benchmark.md)**.
 
 ---
 
@@ -78,7 +79,7 @@ When sources diverged and we checked the **actual SEC Form 10-K face filings**:
 - **Literal 10-K face accuracy even when *both* vendors deviated (`4.48%` remaining cells):** Primary Form 10-K checks verified `pythia-xbrl`'s exact XBRL match on `CAT` PP&E CapEx (`$2,821M` FY25 vs. EODHD `$1,465M` leased-equipment / `yfinance` `-$4,286M`) & Cost of Revenue (`$44,752M`), `FITB` CapEx (`$584M` FY25, `$348M` FY22 vs. EODHD `$472M` Net Change in Cash), `JPM` Net Revenue (`$177,556M` FY24), `XOM` Total Revenues (`$332,238M` FY25), `STT` Debt (`$18,839M`), and `DOV` continuing operating cash flow (`$1,087.8M`).
 - **Transparent Analyst-Convention Caveats (~`1%` of cells):** Remaining clean convention choices are disclosed openly in per-cell provenance—`DAL` Long-Term Debt (`$11,936M` excl. finance leases vs. `$12,507M` incl. leases), `BRK-B` Cash (`$52,569M` total incl. `$692M` restricted cash vs. `$51,877M` unrestricted), and `XOM` single-step Operating Income (`$41,268M` equals pretax vs. vendor EBIT estimate `$33,938M`).
 
-Read the full 18-line scorecard, 3-way adjudication table, and Form 10-K case studies in **[docs/vendor_tieout_audit.md](docs/vendor_tieout_audit.md)**.
+Read the full 18-line scorecard, 3-way adjudication table, and Form 10-K case studies in **[docs/vendor_tieout_audit.md](https://github.com/OneStack-Data/pythia-xbrl/blob/main/docs/vendor_tieout_audit.md)**.
 
 ---
 
@@ -98,10 +99,13 @@ Most open-source EDGAR parsers map one US-GAAP tag per metric (`Revenues`, `Asse
 ## Installation
 
 ```bash
-pip install git+https://github.com/OneStack-Data/pythia-xbrl.git
+pip install pythia-xbrl
 
 # With optional DataFrame (.to_dataframe) and Excel (.to_xlsx) support:
-pip install "pythia-xbrl[all] @ git+https://github.com/OneStack-Data/pythia-xbrl.git"
+pip install "pythia-xbrl[all]"
+
+# Or install directly from GitHub:
+pip install git+https://github.com/OneStack-Data/pythia-xbrl.git
 ```
 
 Set an SEC-compliant `User-Agent` environment variable before making live EDGAR requests:
@@ -183,7 +187,7 @@ pythia-xbrl export BRK-B --statement balance --view as_filed --format xlsx
 pythia-xbrl export AAPL --statement cashflow --period quarter --limit all --format md
 ```
 
-See [examples/quickstart.py](examples/quickstart.py), [examples/embed_app_integration.py](examples/embed_app_integration.py), and [examples/api_and_ai_agents.py](examples/api_and_ai_agents.py) for runnable walkthroughs.
+See [examples/quickstart.py](https://github.com/OneStack-Data/pythia-xbrl/blob/main/examples/quickstart.py), [examples/embed_app_integration.py](https://github.com/OneStack-Data/pythia-xbrl/blob/main/examples/embed_app_integration.py), and [examples/api_and_ai_agents.py](https://github.com/OneStack-Data/pythia-xbrl/blob/main/examples/api_and_ai_agents.py) for runnable walkthroughs.
 
 ---
 
@@ -317,4 +321,4 @@ python benchmarks/run_yfinance_tieout.py --cache-dir ~/.cache/pythia_xbrl/sec_ed
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [Apache License 2.0](https://github.com/OneStack-Data/pythia-xbrl/blob/main/LICENSE).
