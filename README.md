@@ -98,10 +98,10 @@ Most open-source EDGAR parsers map one US-GAAP tag per metric (`Revenues`, `Asse
 ## Installation
 
 ```bash
-pip install pythia-xbrl
+pip install git+https://github.com/OneStack-Data/pythia-xbrl.git
 
 # With optional DataFrame (.to_dataframe) and Excel (.to_xlsx) support:
-pip install "pythia-xbrl[all]"
+pip install "pythia-xbrl[all] @ git+https://github.com/OneStack-Data/pythia-xbrl.git"
 ```
 
 Set an SEC-compliant `User-Agent` environment variable before making live EDGAR requests:

@@ -50,6 +50,8 @@ pythia-xbrl = "pythia_xbrl.cli:main"
 
 [project.urls]
 Homepage = "https://pythia-analytics.com"
+Repository = "https://github.com/OneStack-Data/pythia-xbrl"
+Issues = "https://github.com/OneStack-Data/pythia-xbrl/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pythia_xbrl"]
