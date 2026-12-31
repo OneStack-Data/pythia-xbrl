@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [
-  { name = "OneStack Data / Pythia Analytics" },
+  { name = "OneStack Data LLC" },
 ]
 keywords = ["sec", "edgar", "xbrl", "financial-statements", "10-k", "10-q", "quant", "finance"]
 classifiers = [
@@ -49,7 +49,8 @@ dev = [
 pythia-xbrl = "pythia_xbrl.cli:main"
 
 [project.urls]
-Homepage = "https://pythia-analytics.com"
+Homepage = "https://pythia-analytics.com/pythia-xbrl"
+Documentation = "https://pythia-analytics.com/pythia-xbrl"
 Repository = "https://github.com/OneStack-Data/pythia-xbrl"
 Issues = "https://github.com/OneStack-Data/pythia-xbrl/issues"
 

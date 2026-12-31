@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.OneStack-Data/pythia-xbrl",
+  "title": "Pythia XBRL",
+  "description": "Deterministic SEC EDGAR XBRL financial statements, accounting tie-outs, and filing provenance.",
+  "version": "0.1.0",
+  "websiteUrl": "https://pythia-analytics.com/pythia-xbrl",
+  "repository": {
+    "url": "https://github.com/OneStack-Data/pythia-xbrl",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pythia-xbrl",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp",
+          "description": "Run the native stdio JSON-RPC 2.0 MCP server."
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "SEC_USER_AGENT",
+          "description": "SEC EDGAR User-Agent with contact email (e.g. 'YourApp you@example.com'); required for live SEC EDGAR requests unless running with --offline --cache-dir",
+          "isRequired": false,
+          "isSecret": false,
+          "placeholder": "MyResearchApp research@example.com"
+        }
+      ]
+    }
+  ]
+}
