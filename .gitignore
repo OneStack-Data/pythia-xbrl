@@ -11,3 +11,4 @@ var/
 .cache/
 *.json
 !pyproject.toml
+!server.json

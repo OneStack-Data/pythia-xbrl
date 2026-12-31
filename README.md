@@ -10,7 +10,11 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://github.com/OneStack-Data/pythia-xbrl/blob/main/LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://github.com/OneStack-Data/pythia-xbrl/blob/main/pyproject.toml)
 
-*Built to power [Pythia Analytics](https://pythia-analytics.com) — institutional equity research with zero paid financial-statement vendor fallbacks.*
+*Built by [OneStack Data LLC](https://onestackdata.com/) to power [Pythia Analytics](https://pythia-analytics.com/) — institutional equity research with zero paid financial-statement vendor fallbacks. Documentation & benchmarks: [pythia-analytics.com/pythia-xbrl](https://pythia-analytics.com/pythia-xbrl).*
+
+```bash
+pip install pythia-xbrl
+```
 
 ```python
 from pythia_xbrl import Ticker
@@ -315,9 +319,9 @@ python benchmarks/run_yfinance_tieout.py --cache-dir ~/.cache/pythia_xbrl/sec_ed
 
 ---
 
-## Built by Pythia Analytics
+## Built by OneStack Data & Pythia Analytics
 
-`pythia-xbrl` powers the financial statement normalization and As-Filed SEC provenance engine inside **[Pythia Analytics](https://pythia-analytics.com)**. Visit **[pythia-analytics.com](https://pythia-analytics.com)** for full institutional equity research, multi-factor screening, valuation models, and live portfolio workflows.
+`pythia-xbrl` is built by **[OneStack Data LLC](https://onestackdata.com/)** and powers the financial statement normalization and As-Filed SEC provenance engine inside **[Pythia Analytics](https://pythia-analytics.com/)**. Visit **[pythia-analytics.com/pythia-xbrl](https://pythia-analytics.com/pythia-xbrl)** for product documentation and benchmarks, or **[pythia-analytics.com](https://pythia-analytics.com/)** for full institutional equity research, multi-factor screening, valuation models, and live portfolio workflows.
 
 ## License
 
